@@ -1,0 +1,5 @@
+{
+  "name": "Polling App Test Suite",
+  "description": "A web application that simulates a test suite for a polling app's logic, showcasing AI-generated tests, a manually refined test, and a reflection on the process.",
+  "requestFramePermissions": []
+}
